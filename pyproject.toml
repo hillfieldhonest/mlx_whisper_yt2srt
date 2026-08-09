@@ -45,7 +45,7 @@ yt2srt = "mlx_whisper_yt2srt.cli:main"
 [dependency-groups]
 dev = [
     "pytest>=8.0.0",
-    "ruff>=0.11.0",
+    "ruff>=0.16.1",
 ]
 
 [build-system]
